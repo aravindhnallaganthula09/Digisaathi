@@ -1,0 +1,13 @@
+{
+  "name": "digisaathi",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Multilingual digital literacy learning companion",
+  "scripts": {
+    "test": "node --test tests/core.test.cjs tests/render.test.cjs",
+    "test:browser": "node tests/browser-smoke.cjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

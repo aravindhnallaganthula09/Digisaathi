@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "DigiSaathi — Digital Literacy Companion",
+  "short_name": "DigiSaathi",
+  "description": "Learn digital skills, practise safely and track your progress in English, Hindi and Telugu.",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f6f2",
+  "theme_color": "#144a42",
+  "icons": [
+    {"src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
+  ]
+}
