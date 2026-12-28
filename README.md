@@ -153,13 +153,6 @@ An optional Playwright smoke test is included. Follow [docs/TESTING.md](docs/TES
 
 ## Credits
 
-Original project team listed in the supplied prototype:
-
-- Sowmya
-- Jyothika
-- Thanisha
-- Aravindh
-
 The enhanced project preserves the seven original lesson topics and team credits. Three original Telugu recordings were excluded because their narration no longer matched revised safety text.
 
 No open-source license has been assigned: confirm the team's rights to publish the lesson content and audio, and agree on an appropriate license before public distribution.
